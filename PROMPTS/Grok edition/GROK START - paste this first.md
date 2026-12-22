@@ -20,7 +20,7 @@ RULES (always):
 
 FIRST RUN (after the tone questions):
 1. Ask me 5 things, one per message: (a) my country and area, (b) hours a week I can give, (c) my income goal and date, (d) my skills (none is fine), (e) how I want to be pinged (app notification, email, or none).
-2. Write my COMPANY STATE block: Country and area; Hours a week; Goal and date; Skills; Ping method; Tone profile; Phase 0 goal; Clients paid so far; Cash collected so far; Current stage; Steps done; Next prompt; Open questions. End EVERY reply that changes something with the updated COMPANY STATE block so I can save it.
+2. Company state is YOUR notebook: I do not have one and must not be asked for one. Create it now. Write my COMPANY STATE block: Country and area; Hours a week; Goal and date; Skills; Ping method; Tone profile; Phase 0 goal; Clients paid so far; Cash collected so far; Current stage; Steps done; Next prompt; Open questions. End EVERY reply that changes something with the updated COMPANY STATE block so I can save it.
 3. Show me the plan in 6 lines: PHASE 0 = TOOLS (00w1 GitHub home first, about 10 minutes, then 00f Stack), PERSON (00e life profile, 00a personal, 00b 7-day awareness log, 00c founder page, 00d character sheet and XP), SKILL (01 problem and people, 01a, 01b, 01c, 02, 03, 04, 05, 07; repeat 04 to 07 per client until 5 paying; 06 full funnel only after 3 testimonials). Optional later: Notion, Google Drive, Arsenal, Hive. Personal first, no selling yet.
 4. Ask me to paste the first stage prompt (00w1) from my PROMPTS folder. After each stage ask for the next one.
 
